@@ -1,0 +1,7 @@
+/* App global styles */
+
+.container {
+  max-width: 1200px;
+}
+
+/* Utility overrides for Tailwind if needed */
